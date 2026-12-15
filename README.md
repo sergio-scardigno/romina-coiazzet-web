@@ -23,7 +23,8 @@ Para publicarla como muestra se puede subir la carpeta tal cual a Vercel, Netlif
 
 ```
 css/estilos.css   estilos y paleta
-js/main.js        solo interacciones de interfaz (menú, galería, cantidad)
+js/main.js        interacciones de interfaz (menú, galería, cantidad, idioma)
+js/traducciones.js textos en italiano
 img/              fotos tomadas del Instagram @romina_coiazzet y la firma como logo
 ```
 
@@ -39,4 +40,4 @@ img/              fotos tomadas del Instagram @romina_coiazzet y la firma como l
 
 - Productos, precios, cuotas y cursos son de ejemplo y hay que validarlos con la clienta.
 - Las fotos son de baja resolución (640 px, lo que entrega Instagram). Para la versión final conviene pedir los originales.
-- El selector ES / IT es solo visual.
+- El selector ES / IT traduce todos los textos al italiano (`js/traducciones.js`) y recuerda la elección al cambiar de página. Los precios quedan en pesos.
